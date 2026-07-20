@@ -4,8 +4,8 @@ A dashboard for security engineers to bulk-upload, view, filter, search, sort,
 and investigate system audit logs. Built with React (Vite), Node.js, Express,
 and MongoDB.
 
-**Live demo:** _add your deployed frontend URL here_
-**API:** _add your deployed backend URL here_
+**Live demo:** https://audit-log-dashboard-beta.vercel.app
+**API:** https://audit-log-dashboard-y6o1.onrender.com
 
 ---
 
